@@ -1,7 +1,7 @@
 {
   "name": "qbft-network",
   "version": "1.0.0",
-  "description": "",
+  "description": "Permissioned interbank settlement demo on Hyperledger Besu (QBFT)",
   "main": "hardhat.config.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -16,15 +16,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/kantorkid/hyperledger-besu.git"
+    "url": "git+https://github.com/kantorkid/SWIFT_hyperledger_besu.git"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "Jake Kantor",
+  "license": "GPL-3.0",
   "bugs": {
-    "url": "https://github.com/kantorkid/hyperledger-besu/issues"
+    "url": "https://github.com/kantorkid/SWIFT_hyperledger_besu/issues"
   },
-  "homepage": "https://github.com/kantorkid/hyperledger-besu#readme",
+  "homepage": "https://github.com/kantorkid/SWIFT_hyperledger_besu#readme",
   "devDependencies": {
     "@nomicfoundation/hardhat-toolbox": "^6.1.2",
     "hardhat": "^2.22.0"
