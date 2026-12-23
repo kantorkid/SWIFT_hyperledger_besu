@@ -8,6 +8,8 @@ This project demonstrates how approved financial institutions can participate in
 **GitHub:** [github.com/kantorkid](https://github.com/kantorkid)  
 **Contact:** jake.t.kantor@gmail.com
 
+> **Local demo only.** The validator keys and genesis accounts in this repository are throwaway keys for a local four-node network, committed so the demo can be reproduced. Never reuse them or fund them on a real chain. This is an independent project, not affiliated with SWIFT or any bank named in the demo.
+
 ---
 
 ## Why Hyperledger Besu
@@ -223,13 +225,12 @@ SWIFT_hyperledger_besu/
 │   └── demoTransfers.js
 ├── frontend/
 │   ├── src/
-│   ├── package.json
-│   └── vite.config.js
+│   └── package.json
 ├── monitoring/
-│   ├── docker-compose.yml
-│   ├── prometheus.yml
-│   ├── loki-config.yml
-│   └── promtail-config.yml
+│   ├── docker-compose.monitoring.yml
+│   ├── loki/config.yml
+│   ├── prometheus/prometheus.yml
+│   └── promtail/config.yml
 ├── docs/
 │   ├── swift_besu_system_architecture.svg
 │   └── swift_settlement_flow.svg
@@ -334,4 +335,4 @@ docker compose up -d
 
 ## License
 
-GPL-3.0
+[GPL-3.0](LICENSE)
